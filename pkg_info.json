@@ -1,0 +1,8 @@
+{
+  "filename": "TxDb.Mmusculus.UCSC.mm39.refGene_3.19.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "TxDb.Mmusculus.UCSC.mm39.refGene",
+  "source_ver": "src/contrib/TxDb.Mmusculus.UCSC.mm39.refGene_3.19.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/TxDb.Mmusculus.UCSC.mm39.refGene_3.19.0.tar.gz",
+  "version": "3.19.0"
+}
